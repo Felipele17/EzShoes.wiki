@@ -4,4 +4,5 @@ Bruno Albuquerque - Estudante de Sistema de Informação na faculdade Presbiteri
 
 Felipe Torales Leite - Estudante de Sistema de Informação na faculdade Presbiteriana Mackenzie. Conhecedor de programação em Java. Estagiário na Apple Develepor Academy.
 
-![Diagrama de Atividade](https://prnt.sc/10pg8oq)
+https://prnt.sc/10pgal7 (Diagrama de atividade)
+
