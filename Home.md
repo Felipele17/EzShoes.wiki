@@ -3,3 +3,5 @@ EzShoes é um aplicativo de compra e venda de tênis, onde tanto você quanto qu
 Bruno Albuquerque - Estudante de Sistema de Informação na faculdade Presbiteriana Mackenzie. Conhecedor de programação em Java e Python.
 
 Felipe Torales Leite - Estudante de Sistema de Informação na faculdade Presbiteriana Mackenzie. Conhecedor de programação em Java. Estagiário na Apple Develepor Academy.
+
+![Diagrama de Atividade](https://prnt.sc/10pg8oq)
