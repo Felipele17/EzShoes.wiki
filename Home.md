@@ -4,6 +4,8 @@ Bruno Albuquerque (32070160) - Estudante de Sistema de Informação na faculdade
 
 Felipe Torales Leite (32034539) - Estudante de Sistema de Informação na faculdade Presbiteriana Mackenzie. Conhecedor de programação em Java. Estagiário na Apple Develepor Academy.
 
-https://prnt.sc/10pgal7 (Diagrama de atividade)
+https://prnt.sc/10pgal7 (Diagrama de Atividade)
 
 Video explicativo:https://youtu.be/VofexY06NL8
+
+https://prnt.sc/11o8pdq (Diagrama de Classes)
