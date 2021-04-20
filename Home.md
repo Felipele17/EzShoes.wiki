@@ -8,6 +8,6 @@ https://prnt.sc/10pgal7 (Diagrama de Atividade)
 
 Video explicativo:https://youtu.be/VofexY06NL8
 
-https://prnt.sc/11o8pdq (Diagrama de Classes)
+https://prnt.sc/11r9n1v (Diagrama de Classes)
 
 https://prnt.sc/11oacr0 (Telas e navegação)
