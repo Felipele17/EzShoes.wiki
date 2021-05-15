@@ -12,4 +12,4 @@ https://prnt.sc/11r9n1v (Diagrama de Classes)
 
 https://prnt.sc/11oacr0 (Telas e navegação)
 
-https://prnt.sc/12xz50o (Diagrama de Caso de Uso)
+https://prnt.sc/12z3xgp (Diagrama de Caso de Uso)
