@@ -13,3 +13,11 @@ https://prnt.sc/11r9n1v (Diagrama de Classes)
 https://prnt.sc/11oacr0 (Telas e navegação)
 
 https://prnt.sc/12z3xgp (Diagrama de Caso de Uso)
+
+Diagrama de sequência (em partes):
+https://prnt.sc/12z7byf
+https://prnt.sc/12z7cdp
+https://prnt.sc/12z7cxz
+https://prnt.sc/12z7df5
+https://prnt.sc/12z7e5u
+https://prnt.sc/12z7euy
