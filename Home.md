@@ -5,3 +5,5 @@ https://prnt.sc/1qr96ru (Diagrama de Atividade)
 https://youtu.be/ydsNcxc-gt4 (Vídeo explicando o diagrama de atividade)
 
 https://prnt.sc/1rfwcev (Diagrama de Classe)
+
+https://prnt.sc/1rfxj84 (Diagrama de Estado)
