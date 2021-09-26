@@ -23,3 +23,7 @@ https://prnt.sc/1tncwvl
 https://prnt.sc/1tncxq2
 
 https://prnt.sc/1tncyod
+
+https://prnt.sc/1tnl32z (Telas e navegação)
+
+https://youtu.be/usUDjTxxltI (Vídeo explicando as telas e navegação)
