@@ -9,3 +9,11 @@ https://prnt.sc/1rfwcev (Diagrama de Classe)
 https://prnt.sc/1rfxj84 (Diagrama de Estado)
 
 https://prnt.sc/1tmmeqx (Diagrama de Caso de Uso)
+
+Diagrama de sequência em partes:
+https://prnt.sc/1tncrsh
+https://prnt.sc/1tncv10
+https://prnt.sc/1tncw09
+https://prnt.sc/1tncwvl
+https://prnt.sc/1tncxq2
+https://prnt.sc/1tncyod
