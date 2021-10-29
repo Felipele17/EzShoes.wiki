@@ -28,6 +28,10 @@ https://prnt.sc/1tnl32z (Telas e navegação)
 
 https://youtu.be/usUDjTxxltI (Vídeo explicando as telas e navegação)
 
+------------------------------------------------------------------------------------------------------------------
+
+Pós feedbacks da professora
+
 https://prnt.sc/1xo6s9j (Diagrama de Caso de Uso arrumado)
 
 https://prnt.sc/1xogxju (Modelo de classe arrumado)
