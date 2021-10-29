@@ -31,3 +31,11 @@ https://youtu.be/usUDjTxxltI (Vídeo explicando as telas e navegação)
 https://prnt.sc/1xo6s9j (Diagrama de Caso de Uso arrumado)
 
 https://prnt.sc/1xogxju (Modelo de classe arrumado)
+
+Diagramas de sequência em partes (arrumados):
+
+https://prnt.sc/1xonueq
+
+https://prnt.sc/1xony27
+
+https://prnt.sc/1xoo01a
