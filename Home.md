@@ -24,7 +24,7 @@ https://drive.google.com/file/d/1X5tF4eIVszOTX5pwPwed-cuRwupD4gFk/view?usp=shari
 
 https://drive.google.com/file/d/1_qozgIICvFMCnBRvHzdH17J73tFWr8eg/view?usp=sharing
 
-https://prnt.sc/1tnl32z (Telas e navegação)
+https://drive.google.com/file/d/1q-PAFPrz1MouyhZVy1Tl5i0-FIZoemnu/view?usp=sharing (Telas e navegação)
 
 https://youtu.be/usUDjTxxltI (Vídeo explicando as telas e navegação)
 
