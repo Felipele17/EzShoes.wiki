@@ -32,14 +32,14 @@ https://youtu.be/usUDjTxxltI (Vídeo explicando as telas e navegação)
 
 Pós feedbacks da professora
 
-https://prnt.sc/1xo6s9j (Diagrama de Caso de Uso arrumado)
+https://drive.google.com/file/d/1IkynAs2gMeOC5m-Wpz8IbnFXWMhHm3g4/view?usp=sharing (Diagrama de Caso de Uso arrumado)
 
 https://drive.google.com/file/d/1sGzR9AgpJC7q21q1WrACiMdtpNMLd4YM/view?usp=sharing (Modelo de classe arrumado)
 
 Diagramas de sequência em partes (arrumados):
 
-https://prnt.sc/1xonueq
+https://drive.google.com/file/d/1X046VxjP837KgRvbpFx4pghHSDQTaG7s/view?usp=sharing
 
-https://prnt.sc/1xony27
+https://drive.google.com/file/d/1DsiS7cdYUCUbmhM_6QeaW9mBNMQnUc8w/view?usp=sharing
 
-https://prnt.sc/1xoo01a
+https://drive.google.com/file/d/1Z7D8FzPnOG3BfQvaT4m4Cu4puJn2tH4T/view?usp=sharing
