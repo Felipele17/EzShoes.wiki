@@ -34,7 +34,7 @@ Pós feedbacks da professora
 
 https://prnt.sc/1xo6s9j (Diagrama de Caso de Uso arrumado)
 
-https://prnt.sc/1xogxju (Modelo de classe arrumado)
+https://drive.google.com/file/d/1sGzR9AgpJC7q21q1WrACiMdtpNMLd4YM/view?usp=sharing (Modelo de classe arrumado)
 
 Diagramas de sequência em partes (arrumados):
 
