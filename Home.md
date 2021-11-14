@@ -1,28 +1,28 @@
 EzShoes é um aplicativo de compra e venda de tênis, onde tanto você quanto qualquer pessoa pode ser o comprador ou vendedor. Os donos e funcionários do app irão ser os intermediários para confirmar a qualidade dos produtos e entregar de um modo eficiente e seguro.
 
-https://prnt.sc/1qr96ru (Diagrama de Atividade)
+https://drive.google.com/file/d/1uRaASoOTObfbVojecazTYzWkdwepYTR1/view?usp=sharing (Diagrama de Atividade)
 
 https://youtu.be/ydsNcxc-gt4 (Vídeo explicando o diagrama de atividade)
 
-https://prnt.sc/1rfwcev (Diagrama de Classe)
+https://drive.google.com/file/d/11EHsp9pIWDfsMYSeo3sJOOMZwz2qkVeV/view?usp=sharing (Diagrama de Classe)
 
-https://prnt.sc/1rfxj84 (Diagrama de Estado)
+https://drive.google.com/file/d/1yFMyj6-lY6sAyEeHxT2wwlxQkSCAgMpE/view?usp=sharing (Diagrama de Estado)
 
-https://prnt.sc/1tmmeqx (Diagrama de Caso de Uso)
+https://drive.google.com/file/d/10LzZ2ATYRy2sFT03L18wI73hzYCr_FiJ/view?usp=sharing (Diagrama de Caso de Uso)
 
 Diagrama de sequência em partes:
 
-https://prnt.sc/1tncrsh
+https://drive.google.com/file/d/1Babdyhcg3DlPJ9xXQgPZvuOniZj0aLZi/view?usp=sharing
 
-https://prnt.sc/1tncv10
+https://drive.google.com/file/d/1ts1-uWWHHfi6HI3mNBIActDN0mFBqDwE/view?usp=sharing
 
-https://prnt.sc/1tncw09
+https://drive.google.com/file/d/1sPceQXPC4ykWQ5lPcv8d5XrBE5WKRA2b/view?usp=sharing
 
-https://prnt.sc/1tncwvl
+https://drive.google.com/file/d/1DU3GyD73dF_XGPqOhvCvkLGX-txIRvvp/view?usp=sharing
 
-https://prnt.sc/1tncxq2
+https://drive.google.com/file/d/1X5tF4eIVszOTX5pwPwed-cuRwupD4gFk/view?usp=sharing
 
-https://prnt.sc/1tncyod
+https://drive.google.com/file/d/1_qozgIICvFMCnBRvHzdH17J73tFWr8eg/view?usp=sharing
 
 https://prnt.sc/1tnl32z (Telas e navegação)
 
