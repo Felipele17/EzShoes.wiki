@@ -43,3 +43,11 @@ https://drive.google.com/file/d/1X046VxjP837KgRvbpFx4pghHSDQTaG7s/view?usp=shari
 https://drive.google.com/file/d/1DsiS7cdYUCUbmhM_6QeaW9mBNMQnUc8w/view?usp=sharing
 
 https://drive.google.com/file/d/1Z7D8FzPnOG3BfQvaT4m4Cu4puJn2tH4T/view?usp=sharing
+
+Diagrama de Pacote:
+
+https://drive.google.com/file/d/1sajB_1BJ35BlqEsYMlpRgg9bFhllWgPw/view?usp=sharing
+
+Diagrama de Componente:
+
+https://drive.google.com/file/d/13jaj64RQxdU68MxwkGYkg7JfDt_AKzIW/view?usp=sharing
