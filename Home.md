@@ -51,3 +51,22 @@ https://drive.google.com/file/d/1sajB_1BJ35BlqEsYMlpRgg9bFhllWgPw/view?usp=shari
 Diagrama de Componente:
 
 https://drive.google.com/file/d/13jaj64RQxdU68MxwkGYkg7JfDt_AKzIW/view?usp=sharing
+
+------------------------------------------------------------------------------------------------------------------
+**Entrega Final:**
+
+Diagrama de Atividade: https://drive.google.com/file/d/17epW0ybnG8SV6ey9nYQLoEBDxsTSz0P6/view?usp=sharing
+
+Diagrama de Classe (Domínio): https://drive.google.com/file/d/1T1ixH1jhrENq9JlweaXDnVqNr34L57jJ/view?usp=sharing
+
+Diagrama de Estado: https://drive.google.com/file/d/1WQdqQUR0i993820LrA9n2rOtldUIJX6m/view?usp=sharing
+
+Diagrama de Casos de Uso: https://drive.google.com/file/d/1_YA4umcHw5LTuwy_e5GMIrIYPr5bDSGz/view?usp=sharing
+
+Diagrama de Sequência (Realizar Pedido): https://drive.google.com/file/d/1oF_HPxoN_c1f-l9FU_AqTN0d0FTRAyuC/view?usp=sharing
+
+Diagrama de Pacote: https://drive.google.com/file/d/1sajB_1BJ35BlqEsYMlpRgg9bFhllWgPw/view?usp=sharing
+
+Diagrama de Componentes: https://drive.google.com/file/d/13jaj64RQxdU68MxwkGYkg7JfDt_AKzIW/view?usp=sharing
+
+Telas e Navegação: https://drive.google.com/file/d/1q-PAFPrz1MouyhZVy1Tl5i0-FIZoemnu/view?usp=sharing
